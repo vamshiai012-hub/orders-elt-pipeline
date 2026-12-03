@@ -1,0 +1,162 @@
+[
+  {
+    "rate_date": "2026-10-28",
+    "currency": "CAD",
+    "usd_rate": 1.4047
+  },
+  {
+    "rate_date": "2026-10-28",
+    "currency": "EUR",
+    "usd_rate": 0.89823
+  },
+  {
+    "rate_date": "2026-10-28",
+    "currency": "GBP",
+    "usd_rate": 0.75258
+  },
+  {
+    "rate_date": "2026-10-28",
+    "currency": "INR",
+    "usd_rate": 95.22
+  },
+  {
+    "rate_date": "2026-10-29",
+    "currency": "CAD",
+    "usd_rate": 1.3996
+  },
+  {
+    "rate_date": "2026-10-29",
+    "currency": "EUR",
+    "usd_rate": 0.89847
+  },
+  {
+    "rate_date": "2026-10-29",
+    "currency": "GBP",
+    "usd_rate": 0.75093
+  },
+  {
+    "rate_date": "2026-10-29",
+    "currency": "INR",
+    "usd_rate": 95.27
+  },
+  {
+    "rate_date": "2026-10-30",
+    "currency": "CAD",
+    "usd_rate": 1.3969
+  },
+  {
+    "rate_date": "2026-10-30",
+    "currency": "EUR",
+    "usd_rate": 0.89509
+  },
+  {
+    "rate_date": "2026-10-30",
+    "currency": "GBP",
+    "usd_rate": 0.74633
+  },
+  {
+    "rate_date": "2026-10-30",
+    "currency": "INR",
+    "usd_rate": 94.95
+  },
+  {
+    "rate_date": "2026-11-02",
+    "currency": "CAD",
+    "usd_rate": 1.3974
+  },
+  {
+    "rate_date": "2026-11-02",
+    "currency": "EUR",
+    "usd_rate": 0.89158
+  },
+  {
+    "rate_date": "2026-11-02",
+    "currency": "GBP",
+    "usd_rate": 0.74519
+  },
+  {
+    "rate_date": "2026-11-02",
+    "currency": "INR",
+    "usd_rate": 94.91
+  },
+  {
+    "rate_date": "2026-11-03",
+    "currency": "CAD",
+    "usd_rate": 1.3975
+  },
+  {
+    "rate_date": "2026-11-03",
+    "currency": "EUR",
+    "usd_rate": 0.89453
+  },
+  {
+    "rate_date": "2026-11-03",
+    "currency": "GBP",
+    "usd_rate": 0.74567
+  },
+  {
+    "rate_date": "2026-11-03",
+    "currency": "INR",
+    "usd_rate": 94.75
+  },
+  {
+    "rate_date": "2026-11-04",
+    "currency": "CAD",
+    "usd_rate": 1.3935
+  },
+  {
+    "rate_date": "2026-11-04",
+    "currency": "EUR",
+    "usd_rate": 0.88755
+  },
+  {
+    "rate_date": "2026-11-04",
+    "currency": "GBP",
+    "usd_rate": 0.74075
+  },
+  {
+    "rate_date": "2026-11-04",
+    "currency": "INR",
+    "usd_rate": 94.64
+  },
+  {
+    "rate_date": "2026-11-05",
+    "currency": "CAD",
+    "usd_rate": 1.3966
+  },
+  {
+    "rate_date": "2026-11-05",
+    "currency": "EUR",
+    "usd_rate": 0.89095
+  },
+  {
+    "rate_date": "2026-11-05",
+    "currency": "GBP",
+    "usd_rate": 0.74299
+  },
+  {
+    "rate_date": "2026-11-05",
+    "currency": "INR",
+    "usd_rate": 94.48
+  },
+  {
+    "rate_date": "2026-11-06",
+    "currency": "CAD",
+    "usd_rate": 1.4066
+  },
+  {
+    "rate_date": "2026-11-06",
+    "currency": "EUR",
+    "usd_rate": 0.89566
+  },
+  {
+    "rate_date": "2026-11-06",
+    "currency": "GBP",
+    "usd_rate": 0.74711
+  },
+  {
+    "rate_date": "2026-11-06",
+    "currency": "INR",
+    "usd_rate": 93.92
+  }
+]
