@@ -8,7 +8,10 @@ import os
 from datetime import datetime, timedelta
 
 from airflow import DAG
-from airflow.operators.bash import BashOperator
+try:  # Airflow 3
+    from airflow.providers.standard.operators.bash import BashOperator
+except ImportError:  # Airflow 2
+    from airflow.operators.bash import BashOperator
 
 REPO = os.environ.get("ORDERS_PIPELINE_HOME", "/opt/airflow/orders-elt-pipeline")
 

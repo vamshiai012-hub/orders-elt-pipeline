@@ -13,7 +13,7 @@ scaled down so it runs on a laptop in under a minute.
  Frankfurter FX API ────┘   (incremental)                   (tests)             fct_orders
                                                                                 daily_revenue
                                                                                 orders_rejected
-        orchestrated by Airflow (dags/orders_daily.py), checked by GitHub Actions on every push
+        Airflow DAG included (dags/orders_daily.py); GitHub Actions runs tests + the full pipeline on every push
 ```
 
 ## What it does
@@ -58,10 +58,10 @@ Unit tests: `pytest -q`
 | Choice | Reason |
 |---|---|
 | Load raw first, clean in dbt (ELT) | Raw data stays untouched, so if a cleaning rule changes I just re-run dbt. |
-| DuckDB | Free and local. The SQL is close to Snowflake, so moving the models to Snowflake mainly means changing the dbt profile. |
+| DuckDB | Free and local. The SQL is close to Snowflake, so moving to Snowflake would mean a new dbt profile plus small syntax changes (e.g. Snowflake writes the ASOF join with `MATCH_CONDITION`). |
 | Flag bad rows instead of deleting them | The business can see what was dropped and fix it at the source. |
 | ASOF join for FX | No weekend rates exist; this avoids null USD amounts without copying rates by hand. |
-| One Airflow task per step | If the FX API is down, only that task retries. |
+| One Airflow task per step | If the FX API is down, only that task retries. (Locally I run the same steps with `python -m pipeline.run`; the DAG is ready to drop into an Airflow `dags/` folder.) |
 
 ## About the data
 
