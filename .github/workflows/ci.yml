@@ -1,0 +1,19 @@
+name: pipeline
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  run-pipeline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt pytest
+      - name: Unit tests
+        run: pytest -q
+      - name: Run pipeline end to end (uses the FX file in the repo, no API call)
+        run: python -m pipeline.run --skip-fx
