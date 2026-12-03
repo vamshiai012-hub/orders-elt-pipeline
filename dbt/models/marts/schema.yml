@@ -1,0 +1,22 @@
+version: 2
+
+models:
+  - name: fct_orders
+    description: Valid orders with amounts in USD.
+    columns:
+      - name: order_id
+        tests: [unique, not_null]
+      - name: customer_id
+        tests: [not_null]
+      - name: amount_usd
+        description: Null here would mean we had no FX rate for that currency/date.
+        tests: [not_null]
+
+  - name: orders_rejected
+    description: Orders that failed a cleaning rule, with the reason.
+
+  - name: daily_revenue
+    description: One row per day.
+    columns:
+      - name: order_date
+        tests: [unique, not_null]

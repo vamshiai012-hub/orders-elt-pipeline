@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    description: Files loaded as-is by pipeline/load_raw.py
+    tables:
+      - name: orders
+        description: Daily order exports, every column stored as text
+      - name: fx_rates
+        description: Daily USD exchange rates from the Frankfurter API

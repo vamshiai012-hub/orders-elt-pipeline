@@ -1,0 +1,19 @@
+version: 2
+
+models:
+  - name: stg_orders
+    description: One row per order, typed and de-duplicated. reject_reason is set for bad rows.
+    columns:
+      - name: order_id
+        tests: [unique, not_null]
+      - name: currency
+        tests:
+          - accepted_values:
+              arguments:
+                values: ["USD", "EUR", "GBP", "INR", "CAD"]
+
+  - name: stg_fx_rates
+    description: Daily rate for 1 USD in each currency.
+    columns:
+      - name: usd_rate
+        tests: [not_null]

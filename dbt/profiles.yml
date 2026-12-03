@@ -1,0 +1,8 @@
+orders_elt:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      # dbt is run from the repo root, so this is <repo>/warehouse.duckdb
+      path: warehouse.duckdb
+      threads: 2
